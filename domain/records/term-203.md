@@ -1,0 +1,1 @@
+{"id":"term-203","bucket":"skiffapply","product":"Skiffolio","source":"Apply","component":"dialog.confirm","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"preferences","effect":"saved","status":"approved","target":"应用","note":"Use the short form on the shared settings dialog."}

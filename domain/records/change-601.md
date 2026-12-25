@@ -1,0 +1,1 @@
+{"id":"change-601","bucket":"skiffshare","product":"Skiffolio","source":"Share","component":"sheet.share","control":"button","locale":"zh-CN","kind":"action","surface":"Review sheet","first":10,"last":11,"scope":"collaboration","effect":"invited","note":"Invite named reviewers to the private draft by email."}

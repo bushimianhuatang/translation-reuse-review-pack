@@ -1,0 +1,1 @@
+{"id":"term-302","bucket":"skiffresolve","product":"Skiffolio","source":"Resolve","component":"thread.action","control":"button","locale":"zh-CN","kind":"term","first":12,"last":14,"scope":"discussion","effect":"closed","status":"approved","target":"解决讨论","note":"The collaboration glossary uses an imperative verb on the same discussion control."}

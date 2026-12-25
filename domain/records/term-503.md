@@ -1,0 +1,1 @@
+{"id":"term-503","bucket":"skiffrestore","product":"Skiffolio","source":"Restore {count}","component":"selection.restore","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"snapshot","effect":"restored","status":"approved","target":"恢复 {count} 个版本","note":"Name the unit for a selection of historical revisions."}

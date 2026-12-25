@@ -1,0 +1,1 @@
+{"id":"change-602","bucket":"skiffshare","product":"Skiffolio","source":"Share","component":"sheet.share","control":"button","locale":"zh-CN","kind":"action","surface":"Review sheet","first":13,"last":14,"scope":"distribution","effect":"linked","note":"Create a link that anyone with the URL can open."}

@@ -1,0 +1,1 @@
+{"id":"term-101","bucket":"skiffarchive","product":"Skiffolio","source":"Archive","component":"item.menu","control":"menu-item","locale":"zh-CN","kind":"term","first":10,"last":11,"scope":"mail","effect":"filed","status":"approved","target":"归档","note":"The inbox style guide covers the desktop rollout through version 11."}

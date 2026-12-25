@@ -1,0 +1,1 @@
+{"id":"term-702","bucket":"skiffmute","product":"Skiffolio","source":"Mute","component":"call.toggle","control":"toggle","locale":"zh-CN","kind":"term","first":12,"last":14,"scope":"playback","effect":"silent","status":"approved","target":"关闭扬声器","note":"Use when incoming audio stops on this device."}

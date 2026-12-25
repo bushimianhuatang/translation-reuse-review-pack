@@ -1,0 +1,12 @@
+[
+  {"id":"bulletin","product":"Skiffolio","source":"Release","locale":"zh-CN","old":"发布","surface":"Bulletin board","component":"toolbar.primary","control":"button","from":11,"version":12},
+  {"id":"editor","product":"Skiffolio","source":"Release","locale":"zh-CN","old":"发布","surface":"Editing desk","component":"toolbar.primary","control":"button","from":11,"version":12},
+  {"id":"handoff","product":"Skiffolio","source":"Release","locale":"zh-CN","old":"发布","surface":"Handoff panel","component":"toolbar.primary","control":"button","from":11,"version":12},
+  {"id":"inbox","product":"Skiffolio","source":"Archive","locale":"zh-CN","old":"归档","surface":"Team inbox","component":"item.menu","control":"menu-item","from":11,"version":12},
+  {"id":"filters","product":"Skiffolio","source":"Apply","locale":"zh-CN","old":"应用","surface":"Search filters","component":"dialog.confirm","control":"button","from":11,"version":12},
+  {"id":"discussion","product":"Skiffolio","source":"Resolve","locale":"zh-CN","old":"标为已解决","surface":"Comment thread","component":"thread.action","control":"button","from":11,"version":12},
+  {"id":"reminder","product":"Skiffolio","source":"Dismiss","locale":"zh-CN","old":"忽略","surface":"Reminder banner","component":"notice.close","control":"button","from":11,"version":12},
+  {"id":"trash","product":"Skiffolio","source":"Restore {count}","locale":"zh-CN","old":"还原 {count} 项","surface":"Trash selection","component":"selection.restore","control":"button","from":11,"version":12},
+  {"id":"sharing","product":"Skiffolio","source":"Share","locale":"zh-CN","old":"邀请协作","surface":"Review sheet","component":"sheet.share","control":"button","from":11,"version":12},
+  {"id":"call","product":"Skiffolio","source":"Mute","locale":"zh-CN","old":"麦克风静音","surface":"Call controls","component":"call.toggle","control":"toggle","from":11,"version":12}
+]

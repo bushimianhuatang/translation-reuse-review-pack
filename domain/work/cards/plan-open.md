@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Load","component":"plan.main","control":"button","locale":"zh-CN","surface":"Test bench","id":"plan-open","bucket":"relaybench","kind":"action","first":1,"last":1,"scope":"planning","effect":"opened","note":"Load a saved test plan into the editor."}

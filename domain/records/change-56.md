@@ -1,0 +1,1 @@
+{"id":"change-56","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"action","surface":"Editing desk","first":10,"last":11,"scope":"distribution","effect":"public","note":"An editor sends the checked-out story straight to readers."}

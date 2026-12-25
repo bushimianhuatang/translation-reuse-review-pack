@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Remove {n}","component":"selection.remove","control":"button","locale":"zh-CN","surface":"Selection","id":"files","bucket":"relayselection","kind":"action","first":1,"last":1,"scope":"storage","effect":"files-removed","note":"Remove selected files. The counter measures files."}

@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Save","component":"draft.save","control":"button","locale":"zh-CN","surface":"Draft editor","id":"draft-new","bucket":"relayeditor","kind":"action","first":2,"last":2,"scope":"draft","effect":"saved","note":"Save this draft on this device."}

@@ -1,0 +1,1 @@
+{"id":"term-301","bucket":"skiffresolve","product":"Skiffolio","source":"Resolve","component":"thread.action","control":"button","locale":"zh-CN","kind":"term","first":10,"last":12,"scope":"discussion","effect":"closed","status":"approved","target":"标为已解决","note":"The writing team uses a status label for closed discussions."}

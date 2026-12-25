@@ -1,0 +1,3 @@
+✔ indexed 48 files
+✔ wrote ..\o\source.knolo
+✔ build completed in 61ms

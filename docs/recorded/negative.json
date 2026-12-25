@@ -1,0 +1,135 @@
+{
+  "validAlternate": {
+    "verified": true,
+    "format": "v5-knowledge-image",
+    "version": 5,
+    "stateRoot": "sha256-90691924821152d89270a5ace71bb4b24150d488030d449998e108ca66072624",
+    "commitDigest": "sha256-edb0ab017ba79733997a17d6099568f50320f380e528eba975b3a935804e0f49"
+  },
+  "different-image-verify": {
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": "knolo: Receipt bundle pack byte digest mismatch.\n",
+    "expected": "pack byte digest mismatch"
+  },
+  "different-image-cite": {
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": "knolo: Receipt bundle pack byte digest mismatch. Nothing was written.\n",
+    "expected": "pack byte digest mismatch"
+  },
+  "missing-image": {
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": "knolo: ENOENT: no such file or directory, open 'missing.v5'\n",
+    "expected": "ENOENT"
+  },
+  "denied": [
+    {
+      "jsonrpc": "2.0",
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2025-11-25",
+        "capabilities": {},
+        "clientInfo": {
+          "name": "translation-review",
+          "version": "1.0.0"
+        }
+      },
+      "id": 1
+    },
+    {
+      "result": {
+        "protocolVersion": "2025-11-25",
+        "capabilities": {
+          "tools": {
+            "listChanged": true
+          }
+        },
+        "serverInfo": {
+          "name": "knolo",
+          "version": "0.2.4"
+        }
+      },
+      "jsonrpc": "2.0",
+      "id": 1
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "notifications/initialized",
+      "params": {}
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "knolo_search",
+        "arguments": {
+          "query": "skiffarchive",
+          "imageIds": [
+            "files"
+          ],
+          "limit": 16
+        }
+      },
+      "id": 2
+    },
+    {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "ACCESS_DENIED: Knolo policy denies query access to image files."
+          }
+        ],
+        "isError": true
+      },
+      "jsonrpc": "2.0",
+      "id": 2
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "knolo_get",
+        "arguments": {
+          "imageId": "files",
+          "objectId": "sha256-ea24b7abe43daf5e3108b99e85e4bc93b8e9309e3396cced92c402d22025f5da",
+          "stateRoot": "sha256-90691924821152d89270a5ace71bb4b24150d488030d449998e108ca66072624"
+        }
+      },
+      "id": 3
+    },
+    {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "ACCESS_DENIED: Knolo policy denies read access to object sha256-ea24b7abe43daf5e3108b99e85e4bc93b8e9309e3396cced92c402d22025f5da."
+          }
+        ],
+        "isError": true
+      },
+      "jsonrpc": "2.0",
+      "id": 3
+    }
+  ],
+  "wrong-mount-pin": {
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": "knolo-mcp: IMAGE_INVALID: Image files does not match its SHA-256 pin.\n",
+    "expected": "does not match its SHA-256 pin"
+  },
+  "incomplete-coverage": {
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": "node:internal/modules/run_main:123\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: Incomplete coverage\r\n    at recover.mjs:72:1 {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: false,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v22.23.5\r\n",
+    "expected": "Incomplete coverage"
+  },
+  "damaged-image": {
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": "knolo: Receipt bundle pack byte digest mismatch.\n",
+    "expected": "pack byte digest mismatch"
+  }
+}

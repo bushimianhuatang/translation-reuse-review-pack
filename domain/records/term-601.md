@@ -1,0 +1,1 @@
+{"id":"term-601","bucket":"skiffshare","product":"Skiffolio","source":"Share","component":"sheet.share","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"collaboration","effect":"invited","status":"approved","target":"邀请协作","note":"Name the invitation for private reviewer access."}

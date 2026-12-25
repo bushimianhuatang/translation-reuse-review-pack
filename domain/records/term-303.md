@@ -1,0 +1,1 @@
+{"id":"term-303","bucket":"skiffresolve","product":"Skiffolio","source":"Resolve","component":"thread.action","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"revision","effect":"merged","status":"approved","target":"解决冲突","note":"This wording refers to a branch conflict in a revision."}

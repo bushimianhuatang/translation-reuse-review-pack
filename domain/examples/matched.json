@@ -1,0 +1,4 @@
+[
+  {"id":"filters-row","product":"Skiffolio","source":"Apply","locale":"zh-CN","old":"应用","surface":"Search filters","component":"dialog.confirm","control":"button","from":11,"version":12,"proposed":"应用筛选"},
+  {"id":"desk-row","product":"Skiffolio","source":"Release","locale":"zh-CN","old":"发布","surface":"Editing desk","component":"toolbar.primary","control":"button","from":11,"version":12,"proposed":"解除锁定"}
+]

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "review",
+      "path": "./records"
+    }
+  ],
+  "output": {
+    "path": "../o/source.knolo"
+  }
+}

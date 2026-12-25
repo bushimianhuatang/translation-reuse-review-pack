@@ -1,0 +1,1 @@
+{"id":"term-14","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"term","first":10,"last":13,"scope":"distribution","effect":"public","status":"approved","target":"发布","note":"Use for a story that becomes visible to readers at once."}

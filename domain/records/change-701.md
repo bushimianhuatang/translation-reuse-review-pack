@@ -1,0 +1,1 @@
+{"id":"change-701","bucket":"skiffmute","product":"Skiffolio","source":"Mute","component":"call.toggle","control":"toggle","locale":"zh-CN","kind":"action","surface":"Call controls","first":10,"last":12,"scope":"microphone","effect":"silent","note":"The call toolbar stops sending microphone audio to the other participants."}

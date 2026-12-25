@@ -1,0 +1,1 @@
+{"id":"change-72","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"action","surface":"Handoff panel","first":12,"last":12,"scope":"queueing","effect":"ready","note":"Move a staged story into the review queue. Readers cannot see it yet."}

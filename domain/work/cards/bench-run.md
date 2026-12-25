@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Load","component":"plan.main","control":"button","locale":"zh-CN","surface":"Test bench","id":"bench-run","bucket":"relaybench","kind":"action","first":2,"last":2,"scope":"planning","effect":"opened","note":"Apply a load to the specimen."}

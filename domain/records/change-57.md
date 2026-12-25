@@ -1,0 +1,1 @@
+{"id":"change-57","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"action","surface":"Editing desk","first":12,"last":14,"scope":"checkout","effect":"unlocked","note":"Return the editing slot to the team. The draft stays private and another editor can take it."}

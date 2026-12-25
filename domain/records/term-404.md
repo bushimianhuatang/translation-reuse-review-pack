@@ -1,0 +1,1 @@
+{"id":"term-404","bucket":"skiffdismiss","product":"Skiffolio","source":"Dismiss","component":"notice.close","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"assignment","effect":"declined","status":"approved","target":"退回","note":"Use for assignments returned to the shared pool."}

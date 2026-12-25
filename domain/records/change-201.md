@@ -1,0 +1,1 @@
+{"id":"change-201","bucket":"skiffapply","product":"Skiffolio","source":"Apply","component":"dialog.confirm","control":"button","locale":"zh-CN","kind":"action","surface":"Search filters","first":10,"last":14,"scope":"filters","effect":"applied","note":"Refresh the result list with the selected constraints. Leave saved preferences untouched."}

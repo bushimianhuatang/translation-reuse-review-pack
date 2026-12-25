@@ -1,0 +1,1 @@
+{"id":"term-502","bucket":"skiffrestore","product":"Skiffolio","source":"Restore {count}","component":"selection.restore","control":"button","locale":"zh-CN","kind":"term","first":12,"last":14,"scope":"trash","effect":"recovered","status":"approved","target":"还原 {count} 项","note":"The recovery-folder design retains the item counter in its primary action."}

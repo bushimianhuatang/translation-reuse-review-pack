@@ -1,0 +1,1 @@
+{"id":"term-36","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"term","first":10,"last":11,"scope":"checkout","effect":"unlocked","status":"approved","target":"发布","note":"The legacy checkout glossary used the same verb for returning a slot."}

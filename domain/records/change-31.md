@@ -1,0 +1,1 @@
+{"id":"change-31","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"action","surface":"Bulletin board","first":11,"last":12,"scope":"distribution","effect":"public","note":"The button moved to the top of the board. It still makes a draft visible to all readers."}

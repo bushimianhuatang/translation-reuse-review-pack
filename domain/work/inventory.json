@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "files": {
+    "bench-run": {
+      "bucket": "relaybench",
+      "sha256": "eed1ebff9faec3be0115b4d785663a94040a928b439e5834f987ba6656e643d8"
+    },
+    "draft-new": {
+      "bucket": "relayeditor",
+      "sha256": "ed9c3c0682bf29b22b40e775efb58629d4449f02d9929ceda3b7e93fda49a667"
+    },
+    "draft-old": {
+      "bucket": "relayeditor",
+      "sha256": "d087fb75736825c0859d3ddb7ad8af934b2d405b78c3dcc9a6efcc4867d98b49"
+    },
+    "file-word": {
+      "bucket": "relayselection",
+      "sha256": "5b157e28ddb342bfaa1bff3a83c206ce29bb53b4a224ac3f5317536c3c8b5c59"
+    },
+    "files": {
+      "bucket": "relayselection",
+      "sha256": "8e1279427eae2ac01671fed938cce1bfe2c709acc1add58c03428425d5e2d588"
+    },
+    "folders": {
+      "bucket": "relayselection",
+      "sha256": "2e3837436fa7c56ef74a470b9770b4a1657c0b2241671ad4e6ab2f6afffd19f2"
+    },
+    "plan-open": {
+      "bucket": "relaybench",
+      "sha256": "095873efa57a1349eafb14d2f2723c90b72f987b5b6e62ac6ab08fbcea442d96"
+    },
+    "plan-word": {
+      "bucket": "relaybench",
+      "sha256": "10c4b6cf6af5e280af0727969b8240746e4b068f26f504f7988f3ae4df6c22e7"
+    },
+    "save-word": {
+      "bucket": "relayeditor",
+      "sha256": "d378db0219f3d38cddcffc7c39514ccd99df3547432cc4cb470fe4f10f975edf"
+    }
+  }
+}

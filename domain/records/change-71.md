@@ -1,0 +1,1 @@
+{"id":"change-71","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"action","surface":"Handoff panel","first":11,"last":11,"scope":"distribution","effect":"public","note":"The desk chief makes a reviewed story public from staging."}

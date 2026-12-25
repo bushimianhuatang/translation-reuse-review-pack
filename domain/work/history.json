@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "captures": [
+    {
+      "version": 1,
+      "card": {
+        "product": "Relay Studio",
+        "source": "Load",
+        "component": "plan.main",
+        "control": "button",
+        "locale": "zh-CN",
+        "surface": "Test bench",
+        "id": "plan-open",
+        "bucket": "relaybench",
+        "kind": "action",
+        "first": 1,
+        "last": 1,
+        "scope": "planning",
+        "effect": "opened",
+        "note": "Load a saved test plan into the editor."
+      }
+    },
+    {
+      "version": 1,
+      "card": {
+        "product": "Relay Studio",
+        "source": "Remove {n}",
+        "component": "selection.remove",
+        "control": "button",
+        "locale": "zh-CN",
+        "surface": "Selection",
+        "id": "files",
+        "bucket": "relayselection",
+        "kind": "action",
+        "first": 1,
+        "last": 1,
+        "scope": "storage",
+        "effect": "files-removed",
+        "note": "Remove selected files. The counter measures files."
+      }
+    },
+    {
+      "version": 1,
+      "card": {
+        "product": "Relay Studio",
+        "source": "Save",
+        "component": "draft.save",
+        "control": "button",
+        "locale": "zh-CN",
+        "surface": "Draft editor",
+        "id": "draft-old",
+        "bucket": "relayeditor",
+        "kind": "action",
+        "first": 1,
+        "last": 1,
+        "scope": "draft",
+        "effect": "saved",
+        "note": "Save this draft on the device."
+      }
+    }
+  ]
+}

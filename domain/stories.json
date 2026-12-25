@@ -1,0 +1,12 @@
+{
+  "bulletin": {"topic":"Layout change","change":"Only the button position moved. Readers still get the draft immediately.","question":"Does moving Release to the top of the board require a new translation?"},
+  "editor": {"topic":"New meaning","change":"The desk now gives up an editing slot. The draft stays private.","question":"Does a valid publication approval cover a button that only frees a lock?"},
+  "handoff": {"topic":"Pending wording","change":"A story now goes to reviewers before readers can see it.","question":"Can a proposed label for the review queue be used today?"},
+  "inbox": {"topic":"Approval gap","change":"Thread filing stays the same. The two approval periods leave one version uncovered.","question":"May the inbox borrow a renewal that starts next version?"},
+  "filters": {"topic":"Style revision","change":"Only the search style guide changed. The button still filters the result list.","question":"Can the filter drawer keep the same short verb as the settings dialog?"},
+  "discussion": {"topic":"Competing terms","change":"A second glossary begins covering the very same discussion action.","question":"Who should choose between two approved labels that disagree?"},
+  "reminder": {"topic":"Withdrawal","change":"A withdrawal now overlaps the original listing for the same phrase.","question":"Can the old glossary entry overrule a withdrawal for this banner?"},
+  "trash": {"topic":"Same words, new basis","change":"Items now go to a recovery folder. The count still refers to items.","question":"Can the same text survive a change in destination under a separate approval?"},
+  "sharing": {"topic":"Missing action","change":"The sheet is described on either side of the new version. Its behavior in between is undocumented.","question":"Can the link drawer tell us what Share does on the review sheet?"},
+  "call": {"topic":"Conflicting actions","change":"Two overlapping specifications disagree about the direction of audio.","question":"Does the toggle silence the microphone or the speakers?"}
+}

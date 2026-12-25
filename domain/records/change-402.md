@@ -1,0 +1,1 @@
+{"id":"change-402","bucket":"skiffdismiss","product":"Skiffolio","source":"Dismiss","component":"notice.close","control":"button","locale":"zh-CN","kind":"action","surface":"Assignment tray","first":10,"last":14,"scope":"assignment","effect":"declined","note":"Return an unclaimed assignment to the pool for another reviewer."}

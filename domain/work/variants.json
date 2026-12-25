@@ -1,0 +1,126 @@
+[
+  {
+    "id": "load-stale",
+    "title": "Load a plan or apply a load?",
+    "request": "load-check",
+    "question": "Can this label still describe the button?",
+    "explanation": "The operator now applies a physical load. Both action keys still describe opening a plan."
+  },
+  {
+    "id": "load-rescoped",
+    "title": "Describe the physical action",
+    "request": "load-check",
+    "question": "What would authorize a different label?",
+    "explanation": "The new action and a separate approval now describe applying a load.",
+    "update": {
+      "product": "Relay Studio",
+      "source": "Load",
+      "component": "plan.main",
+      "control": "button",
+      "locale": "zh-CN",
+      "surface": "Test bench",
+      "id": "bench-run",
+      "bucket": "relaybench",
+      "kind": "action",
+      "first": 2,
+      "last": 2,
+      "scope": "testing",
+      "effect": "load-applied",
+      "note": "Apply a load to the specimen."
+    },
+    "term": {
+      "product": "Relay Studio",
+      "source": "Load",
+      "component": "plan.main",
+      "control": "button",
+      "locale": "zh-CN",
+      "bucket": "relaybench",
+      "scope": "testing",
+      "effect": "load-applied",
+      "id": "load-word",
+      "kind": "term",
+      "first": 2,
+      "last": 2,
+      "status": "approved",
+      "target": "施加荷载",
+      "note": "Name the physical action on the specimen."
+    }
+  },
+  {
+    "id": "remove-stale",
+    "title": "Same counter, different object",
+    "request": "remove-check",
+    "question": "Does the same placeholder mean the same unit?",
+    "explanation": "The count now measures folders. The earlier approval names files."
+  },
+  {
+    "id": "remove-rescoped",
+    "title": "New unit, no new term",
+    "request": "remove-check",
+    "question": "Is correcting the action enough?",
+    "explanation": "The action now counts folders. There is still no approved folder wording.",
+    "update": {
+      "product": "Relay Studio",
+      "source": "Remove {n}",
+      "component": "selection.remove",
+      "control": "button",
+      "locale": "zh-CN",
+      "surface": "Selection",
+      "id": "folders",
+      "bucket": "relayselection",
+      "kind": "action",
+      "first": 2,
+      "last": 2,
+      "scope": "storage",
+      "effect": "folders-removed",
+      "note": "Remove selected folders. The counter measures folders."
+    }
+  },
+  {
+    "id": "polish-held",
+    "title": "A small wording edit",
+    "request": "save-check",
+    "question": "Did the button change or just the sentence?",
+    "explanation": "Both descriptions refer to a local draft. A reviewer still needs to confirm that interpretation."
+  },
+  {
+    "id": "polish-cleared",
+    "title": "An exact copy edit",
+    "request": "save-check",
+    "question": "What did the reviewer confirm?",
+    "explanation": "A fictional copy-edit review covers this exact pair. The separate Save term is still approved.",
+    "register": "confirmed.json"
+  },
+  {
+    "id": "polish-stale",
+    "title": "One more punctuation change",
+    "request": "save-check",
+    "question": "Can the same confirmation travel to this edit?",
+    "explanation": "Even a punctuation change invalidates the earlier review. The reviewer must read the new pair.",
+    "update": {
+      "product": "Relay Studio",
+      "source": "Save",
+      "component": "draft.save",
+      "control": "button",
+      "locale": "zh-CN",
+      "surface": "Draft editor",
+      "id": "draft-new",
+      "bucket": "relayeditor",
+      "kind": "action",
+      "first": 2,
+      "last": 2,
+      "scope": "draft",
+      "effect": "saved",
+      "note": "Save this draft on this device!"
+    },
+    "register": "confirmed.json"
+  },
+  {
+    "id": "bulletin-draft",
+    "title": "The same receipt, a new draft",
+    "request": "bulletin",
+    "question": "Does the recorded publication approval cover a private preview?",
+    "explanation": "The archived query still covers public release. Only the working description changed. The proposed preview is private.",
+    "draft": "Send the draft to a private preview for editors. Readers cannot see it."
+  }
+]

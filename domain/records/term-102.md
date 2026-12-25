@@ -1,0 +1,1 @@
+{"id":"term-102","bucket":"skiffarchive","product":"Skiffolio","source":"Archive","component":"item.menu","control":"menu-item","locale":"zh-CN","kind":"term","first":13,"last":14,"scope":"mail","effect":"filed","status":"approved","target":"归档","note":"Renewal covers the next desktop rollout starting at version 13."}

@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Load","component":"plan.main","control":"button","locale":"zh-CN","bucket":"relaybench","scope":"planning","effect":"opened","id":"plan-word","kind":"term","first":1,"last":2,"status":"approved","target":"载入方案","note":"Open a previously saved plan."}

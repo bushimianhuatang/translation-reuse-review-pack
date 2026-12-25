@@ -1,0 +1,1 @@
+{"id":"term-37","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"term","first":12,"last":13,"scope":"checkout","effect":"unlocked","status":"approved","target":"解除锁定","note":"Use when another editor can take over a private draft."}

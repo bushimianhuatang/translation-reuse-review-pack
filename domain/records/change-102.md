@@ -1,0 +1,1 @@
+{"id":"change-102","bucket":"skiffarchive","product":"Skiffolio","source":"Archive","component":"item.menu","control":"menu-item","locale":"zh-CN","kind":"action","surface":"Records vault","first":10,"last":14,"scope":"retention","effect":"sealed","note":"Seal a signed file in read-only storage until its retention period ends."}

@@ -1,0 +1,1 @@
+{"id":"term-201","bucket":"skiffapply","product":"Skiffolio","source":"Apply","component":"dialog.confirm","control":"button","locale":"zh-CN","kind":"term","first":10,"last":11,"scope":"filters","effect":"applied","status":"approved","target":"应用","note":"Use the short verb in the original filter drawer."}

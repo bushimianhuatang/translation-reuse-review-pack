@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Remove {n}","component":"selection.remove","control":"button","locale":"zh-CN","surface":"Selection","id":"folders","bucket":"relayselection","kind":"action","first":2,"last":2,"scope":"storage","effect":"files-removed","note":"Remove selected folders. The counter measures folders."}

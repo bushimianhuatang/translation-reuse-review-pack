@@ -1,0 +1,1 @@
+{"id":"change-301","bucket":"skiffresolve","product":"Skiffolio","source":"Resolve","component":"thread.action","control":"button","locale":"zh-CN","kind":"action","surface":"Comment thread","first":10,"last":14,"scope":"discussion","effect":"closed","note":"Close the open discussion without deleting its messages."}

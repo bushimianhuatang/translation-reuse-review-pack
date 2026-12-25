@@ -1,0 +1,1 @@
+{"id":"change-702","bucket":"skiffmute","product":"Skiffolio","source":"Mute","component":"call.toggle","control":"toggle","locale":"zh-CN","kind":"action","surface":"Call controls","first":12,"last":14,"scope":"playback","effect":"silent","note":"The audio redesign describes the same toggle as silencing incoming audio on this device."}

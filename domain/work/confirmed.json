@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "reviews": [
+    {
+      "request": "save-check",
+      "from": 1,
+      "version": 2,
+      "pair": "20946a514b36cc4c112f2409a816b6c29d9b7238faa43231cd2ec1677e867cf6",
+      "state": "confirmed",
+      "validThrough": 2,
+      "kind": "copy-edit",
+      "role": "language-owner",
+      "reason": "Both descriptions save one private draft on this device. Its audience and destination are unchanged."
+    }
+  ]
+}

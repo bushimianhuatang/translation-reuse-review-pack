@@ -1,0 +1,1 @@
+{"id":"term-602","bucket":"skiffshare","product":"Skiffolio","source":"Share","component":"sheet.share","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"distribution","effect":"linked","status":"approved","target":"分享链接","note":"Use this wording for access by URL."}

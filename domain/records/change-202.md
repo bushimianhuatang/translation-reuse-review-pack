@@ -1,0 +1,1 @@
+{"id":"change-202","bucket":"skiffapply","product":"Skiffolio","source":"Apply","component":"dialog.confirm","control":"button","locale":"zh-CN","kind":"action","surface":"Display settings","first":10,"last":14,"scope":"preferences","effect":"saved","note":"Persist the selected display preferences for future sessions."}

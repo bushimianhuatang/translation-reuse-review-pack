@@ -1,0 +1,1468 @@
+{
+  "schema": 1,
+  "captures": [
+    {
+      "version": 10,
+      "card": {
+        "id": "change-202",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Display settings",
+        "first": 10,
+        "last": 14,
+        "scope": "preferences",
+        "effect": "saved",
+        "note": "Persist the selected display preferences for future sessions."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-202",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Display settings",
+        "first": 10,
+        "last": 14,
+        "scope": "preferences",
+        "effect": "saved",
+        "note": "Persist the selected display preferences for future sessions."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-202",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Display settings",
+        "first": 10,
+        "last": 14,
+        "scope": "preferences",
+        "effect": "saved",
+        "note": "Persist the selected display preferences for future sessions."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-202",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Display settings",
+        "first": 10,
+        "last": 14,
+        "scope": "preferences",
+        "effect": "saved",
+        "note": "Persist the selected display preferences for future sessions."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-202",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Display settings",
+        "first": 10,
+        "last": 14,
+        "scope": "preferences",
+        "effect": "saved",
+        "note": "Persist the selected display preferences for future sessions."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-201",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Search filters",
+        "first": 10,
+        "last": 14,
+        "scope": "filters",
+        "effect": "applied",
+        "note": "Refresh the result list with the selected constraints. Leave saved preferences untouched."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-201",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Search filters",
+        "first": 10,
+        "last": 14,
+        "scope": "filters",
+        "effect": "applied",
+        "note": "Refresh the result list with the selected constraints. Leave saved preferences untouched."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-201",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Search filters",
+        "first": 10,
+        "last": 14,
+        "scope": "filters",
+        "effect": "applied",
+        "note": "Refresh the result list with the selected constraints. Leave saved preferences untouched."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-201",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Search filters",
+        "first": 10,
+        "last": 14,
+        "scope": "filters",
+        "effect": "applied",
+        "note": "Refresh the result list with the selected constraints. Leave saved preferences untouched."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-201",
+        "bucket": "skiffapply",
+        "product": "Skiffolio",
+        "source": "Apply",
+        "component": "dialog.confirm",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Search filters",
+        "first": 10,
+        "last": 14,
+        "scope": "filters",
+        "effect": "applied",
+        "note": "Refresh the result list with the selected constraints. Leave saved preferences untouched."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-402",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Assignment tray",
+        "first": 10,
+        "last": 14,
+        "scope": "assignment",
+        "effect": "declined",
+        "note": "Return an unclaimed assignment to the pool for another reviewer."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-402",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Assignment tray",
+        "first": 10,
+        "last": 14,
+        "scope": "assignment",
+        "effect": "declined",
+        "note": "Return an unclaimed assignment to the pool for another reviewer."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-402",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Assignment tray",
+        "first": 10,
+        "last": 14,
+        "scope": "assignment",
+        "effect": "declined",
+        "note": "Return an unclaimed assignment to the pool for another reviewer."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-402",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Assignment tray",
+        "first": 10,
+        "last": 14,
+        "scope": "assignment",
+        "effect": "declined",
+        "note": "Return an unclaimed assignment to the pool for another reviewer."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-402",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Assignment tray",
+        "first": 10,
+        "last": 14,
+        "scope": "assignment",
+        "effect": "declined",
+        "note": "Return an unclaimed assignment to the pool for another reviewer."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-401",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Reminder banner",
+        "first": 10,
+        "last": 14,
+        "scope": "reminder",
+        "effect": "hidden",
+        "note": "Hide this reminder for the current session. It will appear again tomorrow."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-401",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Reminder banner",
+        "first": 10,
+        "last": 14,
+        "scope": "reminder",
+        "effect": "hidden",
+        "note": "Hide this reminder for the current session. It will appear again tomorrow."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-401",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Reminder banner",
+        "first": 10,
+        "last": 14,
+        "scope": "reminder",
+        "effect": "hidden",
+        "note": "Hide this reminder for the current session. It will appear again tomorrow."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-401",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Reminder banner",
+        "first": 10,
+        "last": 14,
+        "scope": "reminder",
+        "effect": "hidden",
+        "note": "Hide this reminder for the current session. It will appear again tomorrow."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-401",
+        "bucket": "skiffdismiss",
+        "product": "Skiffolio",
+        "source": "Dismiss",
+        "component": "notice.close",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Reminder banner",
+        "first": 10,
+        "last": 14,
+        "scope": "reminder",
+        "effect": "hidden",
+        "note": "Hide this reminder for the current session. It will appear again tomorrow."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-31",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Bulletin board",
+        "first": 11,
+        "last": 12,
+        "scope": "distribution",
+        "effect": "public",
+        "note": "The button moved to the top of the board. It still makes a draft visible to all readers."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-31",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Bulletin board",
+        "first": 11,
+        "last": 12,
+        "scope": "distribution",
+        "effect": "public",
+        "note": "The button moved to the top of the board. It still makes a draft visible to all readers."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-56",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Editing desk",
+        "first": 10,
+        "last": 11,
+        "scope": "distribution",
+        "effect": "public",
+        "note": "An editor sends the checked-out story straight to readers."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-56",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Editing desk",
+        "first": 10,
+        "last": 11,
+        "scope": "distribution",
+        "effect": "public",
+        "note": "An editor sends the checked-out story straight to readers."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-57",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Editing desk",
+        "first": 12,
+        "last": 14,
+        "scope": "checkout",
+        "effect": "unlocked",
+        "note": "Return the editing slot to the team. The draft stays private and another editor can take it."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-57",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Editing desk",
+        "first": 12,
+        "last": 14,
+        "scope": "checkout",
+        "effect": "unlocked",
+        "note": "Return the editing slot to the team. The draft stays private and another editor can take it."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-57",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Editing desk",
+        "first": 12,
+        "last": 14,
+        "scope": "checkout",
+        "effect": "unlocked",
+        "note": "Return the editing slot to the team. The draft stays private and another editor can take it."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-71",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Handoff panel",
+        "first": 11,
+        "last": 11,
+        "scope": "distribution",
+        "effect": "public",
+        "note": "The desk chief makes a reviewed story public from staging."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-72",
+        "bucket": "skiffrelease",
+        "product": "Skiffolio",
+        "source": "Release",
+        "component": "toolbar.primary",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Handoff panel",
+        "first": 12,
+        "last": 12,
+        "scope": "queueing",
+        "effect": "ready",
+        "note": "Move a staged story into the review queue. Readers cannot see it yet."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-301",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Comment thread",
+        "first": 10,
+        "last": 14,
+        "scope": "discussion",
+        "effect": "closed",
+        "note": "Close the open discussion without deleting its messages."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-301",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Comment thread",
+        "first": 10,
+        "last": 14,
+        "scope": "discussion",
+        "effect": "closed",
+        "note": "Close the open discussion without deleting its messages."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-301",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Comment thread",
+        "first": 10,
+        "last": 14,
+        "scope": "discussion",
+        "effect": "closed",
+        "note": "Close the open discussion without deleting its messages."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-301",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Comment thread",
+        "first": 10,
+        "last": 14,
+        "scope": "discussion",
+        "effect": "closed",
+        "note": "Close the open discussion without deleting its messages."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-301",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Comment thread",
+        "first": 10,
+        "last": 14,
+        "scope": "discussion",
+        "effect": "closed",
+        "note": "Close the open discussion without deleting its messages."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-302",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Merge conflict",
+        "first": 10,
+        "last": 14,
+        "scope": "revision",
+        "effect": "merged",
+        "note": "Accept the selected branch and write the merge result to the draft."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-302",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Merge conflict",
+        "first": 10,
+        "last": 14,
+        "scope": "revision",
+        "effect": "merged",
+        "note": "Accept the selected branch and write the merge result to the draft."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-302",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Merge conflict",
+        "first": 10,
+        "last": 14,
+        "scope": "revision",
+        "effect": "merged",
+        "note": "Accept the selected branch and write the merge result to the draft."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-302",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Merge conflict",
+        "first": 10,
+        "last": 14,
+        "scope": "revision",
+        "effect": "merged",
+        "note": "Accept the selected branch and write the merge result to the draft."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-302",
+        "bucket": "skiffresolve",
+        "product": "Skiffolio",
+        "source": "Resolve",
+        "component": "thread.action",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Merge conflict",
+        "first": 10,
+        "last": 14,
+        "scope": "revision",
+        "effect": "merged",
+        "note": "Accept the selected branch and write the merge result to the draft."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-503",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Snapshot history",
+        "first": 10,
+        "last": 14,
+        "scope": "snapshot",
+        "effect": "restored",
+        "note": "Copy the selected revisions into the working set. The count measures revisions."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-503",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Snapshot history",
+        "first": 10,
+        "last": 14,
+        "scope": "snapshot",
+        "effect": "restored",
+        "note": "Copy the selected revisions into the working set. The count measures revisions."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-503",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Snapshot history",
+        "first": 10,
+        "last": 14,
+        "scope": "snapshot",
+        "effect": "restored",
+        "note": "Copy the selected revisions into the working set. The count measures revisions."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-503",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Snapshot history",
+        "first": 10,
+        "last": 14,
+        "scope": "snapshot",
+        "effect": "restored",
+        "note": "Copy the selected revisions into the working set. The count measures revisions."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-503",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Snapshot history",
+        "first": 10,
+        "last": 14,
+        "scope": "snapshot",
+        "effect": "restored",
+        "note": "Copy the selected revisions into the working set. The count measures revisions."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-501",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Trash selection",
+        "first": 10,
+        "last": 11,
+        "scope": "trash",
+        "effect": "returned",
+        "note": "Return the selected items to their original folders. The count is the number of items."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-501",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Trash selection",
+        "first": 10,
+        "last": 11,
+        "scope": "trash",
+        "effect": "returned",
+        "note": "Return the selected items to their original folders. The count is the number of items."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-502",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Trash selection",
+        "first": 12,
+        "last": 14,
+        "scope": "trash",
+        "effect": "recovered",
+        "note": "Move the selected items into a recovery folder. The count still measures items."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-502",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Trash selection",
+        "first": 12,
+        "last": 14,
+        "scope": "trash",
+        "effect": "recovered",
+        "note": "Move the selected items into a recovery folder. The count still measures items."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-502",
+        "bucket": "skiffrestore",
+        "product": "Skiffolio",
+        "source": "Restore {count}",
+        "component": "selection.restore",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Trash selection",
+        "first": 12,
+        "last": 14,
+        "scope": "trash",
+        "effect": "recovered",
+        "note": "Move the selected items into a recovery folder. The count still measures items."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-603",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Link drawer",
+        "first": 10,
+        "last": 14,
+        "scope": "distribution",
+        "effect": "linked",
+        "note": "Copy a link accessible to anyone with the URL."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-603",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Link drawer",
+        "first": 10,
+        "last": 14,
+        "scope": "distribution",
+        "effect": "linked",
+        "note": "Copy a link accessible to anyone with the URL."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-603",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Link drawer",
+        "first": 10,
+        "last": 14,
+        "scope": "distribution",
+        "effect": "linked",
+        "note": "Copy a link accessible to anyone with the URL."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-603",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Link drawer",
+        "first": 10,
+        "last": 14,
+        "scope": "distribution",
+        "effect": "linked",
+        "note": "Copy a link accessible to anyone with the URL."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-603",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Link drawer",
+        "first": 10,
+        "last": 14,
+        "scope": "distribution",
+        "effect": "linked",
+        "note": "Copy a link accessible to anyone with the URL."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-601",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Review sheet",
+        "first": 10,
+        "last": 11,
+        "scope": "collaboration",
+        "effect": "invited",
+        "note": "Invite named reviewers to the private draft by email."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-601",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Review sheet",
+        "first": 10,
+        "last": 11,
+        "scope": "collaboration",
+        "effect": "invited",
+        "note": "Invite named reviewers to the private draft by email."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-602",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Review sheet",
+        "first": 13,
+        "last": 14,
+        "scope": "distribution",
+        "effect": "linked",
+        "note": "Create a link that anyone with the URL can open."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-602",
+        "bucket": "skiffshare",
+        "product": "Skiffolio",
+        "source": "Share",
+        "component": "sheet.share",
+        "control": "button",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Review sheet",
+        "first": 13,
+        "last": 14,
+        "scope": "distribution",
+        "effect": "linked",
+        "note": "Create a link that anyone with the URL can open."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-102",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Records vault",
+        "first": 10,
+        "last": 14,
+        "scope": "retention",
+        "effect": "sealed",
+        "note": "Seal a signed file in read-only storage until its retention period ends."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-102",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Records vault",
+        "first": 10,
+        "last": 14,
+        "scope": "retention",
+        "effect": "sealed",
+        "note": "Seal a signed file in read-only storage until its retention period ends."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-102",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Records vault",
+        "first": 10,
+        "last": 14,
+        "scope": "retention",
+        "effect": "sealed",
+        "note": "Seal a signed file in read-only storage until its retention period ends."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-102",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Records vault",
+        "first": 10,
+        "last": 14,
+        "scope": "retention",
+        "effect": "sealed",
+        "note": "Seal a signed file in read-only storage until its retention period ends."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-102",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Records vault",
+        "first": 10,
+        "last": 14,
+        "scope": "retention",
+        "effect": "sealed",
+        "note": "Seal a signed file in read-only storage until its retention period ends."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-101",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Team inbox",
+        "first": 10,
+        "last": 14,
+        "scope": "mail",
+        "effect": "filed",
+        "note": "Remove a thread from the active inbox. Search still finds it and a reply brings it back."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-101",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Team inbox",
+        "first": 10,
+        "last": 14,
+        "scope": "mail",
+        "effect": "filed",
+        "note": "Remove a thread from the active inbox. Search still finds it and a reply brings it back."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-101",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Team inbox",
+        "first": 10,
+        "last": 14,
+        "scope": "mail",
+        "effect": "filed",
+        "note": "Remove a thread from the active inbox. Search still finds it and a reply brings it back."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-101",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Team inbox",
+        "first": 10,
+        "last": 14,
+        "scope": "mail",
+        "effect": "filed",
+        "note": "Remove a thread from the active inbox. Search still finds it and a reply brings it back."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-101",
+        "bucket": "skiffarchive",
+        "product": "Skiffolio",
+        "source": "Archive",
+        "component": "item.menu",
+        "control": "menu-item",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Team inbox",
+        "first": 10,
+        "last": 14,
+        "scope": "mail",
+        "effect": "filed",
+        "note": "Remove a thread from the active inbox. Search still finds it and a reply brings it back."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-701",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Call controls",
+        "first": 10,
+        "last": 12,
+        "scope": "microphone",
+        "effect": "silent",
+        "note": "The call toolbar stops sending microphone audio to the other participants."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-701",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Call controls",
+        "first": 10,
+        "last": 12,
+        "scope": "microphone",
+        "effect": "silent",
+        "note": "The call toolbar stops sending microphone audio to the other participants."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-702",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Call controls",
+        "first": 12,
+        "last": 14,
+        "scope": "playback",
+        "effect": "silent",
+        "note": "The audio redesign describes the same toggle as silencing incoming audio on this device."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-702",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Call controls",
+        "first": 12,
+        "last": 14,
+        "scope": "playback",
+        "effect": "silent",
+        "note": "The audio redesign describes the same toggle as silencing incoming audio on this device."
+      }
+    },
+    {
+      "version": 10,
+      "card": {
+        "id": "change-703",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Notification bar",
+        "first": 10,
+        "last": 14,
+        "scope": "alerts",
+        "effect": "silent",
+        "note": "Silence incoming call notifications while the meeting is open."
+      }
+    },
+    {
+      "version": 11,
+      "card": {
+        "id": "change-703",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Notification bar",
+        "first": 10,
+        "last": 14,
+        "scope": "alerts",
+        "effect": "silent",
+        "note": "Silence incoming call notifications while the meeting is open."
+      }
+    },
+    {
+      "version": 12,
+      "card": {
+        "id": "change-703",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Notification bar",
+        "first": 10,
+        "last": 14,
+        "scope": "alerts",
+        "effect": "silent",
+        "note": "Silence incoming call notifications while the meeting is open."
+      }
+    },
+    {
+      "version": 13,
+      "card": {
+        "id": "change-703",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Notification bar",
+        "first": 10,
+        "last": 14,
+        "scope": "alerts",
+        "effect": "silent",
+        "note": "Silence incoming call notifications while the meeting is open."
+      }
+    },
+    {
+      "version": 14,
+      "card": {
+        "id": "change-703",
+        "bucket": "skiffmute",
+        "product": "Skiffolio",
+        "source": "Mute",
+        "component": "call.toggle",
+        "control": "toggle",
+        "locale": "zh-CN",
+        "kind": "action",
+        "surface": "Notification bar",
+        "first": 10,
+        "last": 14,
+        "scope": "alerts",
+        "effect": "silent",
+        "note": "Silence incoming call notifications while the meeting is open."
+      }
+    }
+  ]
+}

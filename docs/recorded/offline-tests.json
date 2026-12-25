@@ -1,0 +1,65 @@
+{
+  "startedUTC": "2026-12-25T12:16:44.990Z",
+  "finishedUTC": "2026-12-25T12:17:08.924Z",
+  "sums": "d48dfd1ff540c6eeda812d779ac35b11bae686a6e5688626a193b13de5fef774",
+  "archiveCount": 8,
+  "recordedRun": {
+    "startedUTC": "2026-12-25T12:12:58.589Z",
+    "finishedUTC": "2026-12-25T12:13:42.567Z",
+    "indexSHA256": "16f7fe73ec0a628416369ed9d8a61c6f487d6876b122fa20dd63fa9ba7d72e2c",
+    "requestCount": 61,
+    "responseCount": 60,
+    "calls": {
+      "knolo_status": 1,
+      "knolo_verify": 1,
+      "knolo_search": 8,
+      "knolo_get": 48
+    },
+    "dataFilesForReplay": 9,
+    "recoveredRecords": 48,
+    "identicalVerificationAndCitationOutputs": 17
+  },
+  "restoredBytes": 15893,
+  "rejected": [
+    "wrong original",
+    "missing source",
+    "swapped bundle",
+    "swapped cite",
+    "swapped verify",
+    "wrong V4",
+    "truncated V5",
+    "missing reply",
+    "wrong word",
+    "omitted bucket",
+    "changed content",
+    "wrong object",
+    "wrong citation"
+  ],
+  "linuxOS": false,
+  "windowsAppContainer": true,
+  "coldInputRejections": 35,
+  "unlistedPrincipal": {
+    "principal": "box:unlisted",
+    "calls": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "ACCESS_DENIED: Knolo policy denies query access to image files."
+          }
+        ],
+        "isError": true
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "ACCESS_DENIED: Knolo policy denies read access to object sha256-1ef35b9f7f17b10465b5522f2936790fa401923555e190b244f4372ab07c6492."
+          }
+        ],
+        "isError": true
+      }
+    ],
+    "noReceipts": true
+  }
+}

@@ -1,0 +1,1 @@
+{"id":"term-103","bucket":"skiffarchive","product":"Skiffolio","source":"Archive","component":"item.menu","control":"menu-item","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"retention","effect":"sealed","status":"approved","target":"封存","note":"Legal records staff use this verb for read-only retention."}

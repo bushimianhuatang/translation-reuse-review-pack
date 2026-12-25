@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Remove {n}","component":"selection.remove","control":"button","locale":"zh-CN","bucket":"relayselection","scope":"storage","effect":"files-removed","id":"file-word","kind":"term","first":1,"last":2,"status":"approved","target":"删除 {n} 个文件","note":"Count files in the selection."}

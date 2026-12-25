@@ -1,0 +1,1 @@
+{"id":"term-403","bucket":"skiffdismiss","product":"Skiffolio","source":"Dismiss","component":"notice.close","control":"button","locale":"zh-CN","kind":"term","first":12,"last":14,"scope":"reminder","effect":"hidden","status":"pending","target":"暂时关闭","note":"UX writing proposed a phrase that makes the temporary effect explicit."}

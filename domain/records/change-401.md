@@ -1,0 +1,1 @@
+{"id":"change-401","bucket":"skiffdismiss","product":"Skiffolio","source":"Dismiss","component":"notice.close","control":"button","locale":"zh-CN","kind":"action","surface":"Reminder banner","first":10,"last":14,"scope":"reminder","effect":"hidden","note":"Hide this reminder for the current session. It will appear again tomorrow."}

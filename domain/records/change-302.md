@@ -1,0 +1,1 @@
+{"id":"change-302","bucket":"skiffresolve","product":"Skiffolio","source":"Resolve","component":"thread.action","control":"button","locale":"zh-CN","kind":"action","surface":"Merge conflict","first":10,"last":14,"scope":"revision","effect":"merged","note":"Accept the selected branch and write the merge result to the draft."}

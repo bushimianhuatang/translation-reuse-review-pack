@@ -1,0 +1,1 @@
+{"id":"term-402","bucket":"skiffdismiss","product":"Skiffolio","source":"Dismiss","component":"notice.close","control":"button","locale":"zh-CN","kind":"term","first":12,"last":14,"scope":"reminder","effect":"hidden","status":"revoked","target":"忽略","note":"The terminology board withdrew this wording because the reminder returns next session."}

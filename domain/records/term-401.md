@@ -1,0 +1,1 @@
+{"id":"term-401","bucket":"skiffdismiss","product":"Skiffolio","source":"Dismiss","component":"notice.close","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"reminder","effect":"hidden","status":"approved","target":"忽略","note":"The desktop glossary lists a short verb for this session-only reminder."}

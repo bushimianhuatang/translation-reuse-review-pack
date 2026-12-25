@@ -1,0 +1,1 @@
+{"id":"change-703","bucket":"skiffmute","product":"Skiffolio","source":"Mute","component":"call.toggle","control":"toggle","locale":"zh-CN","kind":"action","surface":"Notification bar","first":10,"last":14,"scope":"alerts","effect":"silent","note":"Silence incoming call notifications while the meeting is open."}

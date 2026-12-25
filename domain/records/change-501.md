@@ -1,0 +1,1 @@
+{"id":"change-501","bucket":"skiffrestore","product":"Skiffolio","source":"Restore {count}","component":"selection.restore","control":"button","locale":"zh-CN","kind":"action","surface":"Trash selection","first":10,"last":11,"scope":"trash","effect":"returned","note":"Return the selected items to their original folders. The count is the number of items."}

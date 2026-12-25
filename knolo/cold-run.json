@@ -1,0 +1,45 @@
+{
+  "run": "Cold build from the 48 locked cards",
+  "controller": "review.py cold with the Windows AppContainer backend",
+  "startedUTC": "2026-12-25T12:14:34.107Z",
+  "finishedUTC": "2026-12-25T12:15:19.110Z",
+  "linuxLauncherTested": false,
+  "input": {
+    "cards": 48,
+    "codeConfigAndLocks": 11,
+    "archivedEvidenceFiles": 0,
+    "toolArchives": 8
+  },
+  "output": {
+    "directory": "evidence/",
+    "fileCount": 34,
+    "stateRoot": "sha256-fd170e5da83376561b50239e9330742a020572d8ee5e6a2b6827f3562f9ff467",
+    "matchesPublishedPin": true,
+    "stableSHA256": {
+      "files.v5": "f42dc79821f21331c0c46fdf87cda3f1700ad34c1206bc75d3c3931a93a4965c",
+      "pin.json": "a0d116f3205aef23811aaa178d224e98d6d4727d4fa8db87acde83d50d88f86e",
+      "policy.json": "5193117425ca38a311831e83f98671c260bea6b1746d52b5fc6aa2d8b658ffd9",
+      "source.knolo": "951be59a1618eac6899c459cfc3b5f29c5dc04e75163260165ab64f5591a0ce0",
+      "verify-v4.json": "c5098c9507ee99e65d518092356ea048372b04b99b4a3f5f87bb3fc305d1c98f",
+      "verify-v5.json": "c2e05bc67cd886b2b8f8c6a687199e8edfdac2aab422e60a78e36c39b680bf14"
+    }
+  },
+  "live": {
+    "principal": "box:reader",
+    "queries": 8,
+    "fullReads": 48,
+    "newReceiptIDs": 8,
+    "sharedReceiptIDsWithPublishedRun": 0
+  },
+  "replay": {
+    "dataFiles": 9,
+    "verified": 8,
+    "cited": 8,
+    "cardsRecovered": 48
+  },
+  "stdout": [
+    "cold OK 48 records, 8 verified and cited queries",
+    "V5 SHA-256 f42dc79821f21331c0c46fdf87cda3f1700ad34c1206bc75d3c3931a93a4965c",
+    "State root sha256-fd170e5da83376561b50239e9330742a020572d8ee5e6a2b6827f3562f9ff467"
+  ]
+}

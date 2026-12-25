@@ -1,0 +1,1 @@
+{"id":"term-501","bucket":"skiffrestore","product":"Skiffolio","source":"Restore {count}","component":"selection.restore","control":"button","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"trash","effect":"returned","status":"approved","target":"还原 {count} 项","note":"Keep the item counter for moves back to the original folders."}

@@ -1,0 +1,1 @@
+{"id":"term-202","bucket":"skiffapply","product":"Skiffolio","source":"Apply","component":"dialog.confirm","control":"button","locale":"zh-CN","kind":"term","first":12,"last":14,"scope":"filters","effect":"applied","status":"approved","target":"应用筛选","note":"The revised search style guide names the object of the verb in filter controls."}

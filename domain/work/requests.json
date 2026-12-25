@@ -1,0 +1,38 @@
+[
+  {
+    "id": "load-check",
+    "product": "Relay Studio",
+    "source": "Load",
+    "locale": "zh-CN",
+    "old": "载入方案",
+    "surface": "Test bench",
+    "component": "plan.main",
+    "control": "button",
+    "version": 2,
+    "from": 1
+  },
+  {
+    "id": "remove-check",
+    "product": "Relay Studio",
+    "source": "Remove {n}",
+    "locale": "zh-CN",
+    "old": "删除 {n} 个文件",
+    "surface": "Selection",
+    "component": "selection.remove",
+    "control": "button",
+    "version": 2,
+    "from": 1
+  },
+  {
+    "id": "save-check",
+    "product": "Relay Studio",
+    "source": "Save",
+    "locale": "zh-CN",
+    "old": "保存",
+    "surface": "Draft editor",
+    "component": "draft.save",
+    "control": "button",
+    "version": 2,
+    "from": 1
+  }
+]

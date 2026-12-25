@@ -1,0 +1,9 @@
+id,record,field,value,outcome,target,rationale
+handoff,term-54,status,approved,replace,送审,An approval for the waiting proposal would authorize a queue label.
+editor,term-37,status,pending,block,,A withdrawn carryover remains barred if the unlocking term is still pending.
+inbox,term-102,first,12,keep,归档,A renewal one version earlier would close the inbox gap.
+discussion,term-302,first,13,keep,标为已解决,Moving one approval forward avoids the overlap.
+reminder,term-402,first,13,keep,忽略,Before withdrawal the existing listing is still effective.
+trash,term-502,status,pending,review,,An old approval for returning items to original folders cannot authorize the new destination.
+sharing,change-601,last,12,keep,邀请协作,One more documented version would resolve the missing behavior.
+call,change-701,last,11,replace,关闭扬声器,Ending the microphone specification earlier would leave only playback.

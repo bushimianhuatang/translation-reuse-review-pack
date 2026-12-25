@@ -1,0 +1,66 @@
+{
+  "@knolo/box": {
+    "version": "0.1.2",
+    "url": "https://registry.npmjs.org/@knolo/box/-/box-0.1.2.tgz",
+    "integrity": "sha512-rXuWMH9frc/Lqj37xQDV3iV1J+ZXGPmPsDz3yeX2r0zY4v4nszrs0CQwLMou4RErT3XSvfRKnEs2CDhuYY2Q/w==",
+    "compressed": 21200,
+    "treeSHA256": "c9949eeefcf3cb0bc889abab94371190ca7656eb4d6eede38b5f9b2604be3972",
+    "files": 27
+  },
+  "@knolo/cli": {
+    "version": "6.2.11",
+    "url": "https://registry.npmjs.org/@knolo/cli/-/cli-6.2.11.tgz",
+    "integrity": "sha512-H/AR7x5VIq7KqifM6FtOS9bw+SIIXUBZlrUpDc9GorS7Jh7JQXnIDQ7pZLM+LNSNuENyqV9R0haowh37E3K5Zg==",
+    "compressed": 184349,
+    "treeSHA256": "cc9fb196513c4e506a1a92c173734e3922d00277d8a5cd35258b9bf688dcbc7b",
+    "files": 33
+  },
+  "@knolo/core": {
+    "version": "6.2.4",
+    "url": "https://registry.npmjs.org/@knolo/core/-/core-6.2.4.tgz",
+    "integrity": "sha512-kj89BtO6v1EuiFUVV2JvrrTCfZbE8u+XyN++VzgPZX1ncaDUXx3TBdrPdSY/4DXtuAxRJpmbjI33qgMk64epqQ==",
+    "compressed": 315189,
+    "treeSHA256": "a3a9ba1f3052f7524c5e05a67bb5bf977ba55ec0be2542d7c02c428c3e9d2dfb",
+    "files": 387
+  },
+  "@knolo/mcp": {
+    "version": "0.2.4",
+    "url": "https://registry.npmjs.org/@knolo/mcp/-/mcp-0.2.4.tgz",
+    "integrity": "sha512-TIaNX8tG+zkIOhJ73ZNFxShjaznim8jvxcMS+bW1TTwkoCskp4esGbFg2sUSDchSlBuTUjK0bYEXQ86abQZ4gQ==",
+    "compressed": 14312,
+    "treeSHA256": "26babc6f739d7bba9907339b25d6554de6c588614fc2c4ed14e2984f4bb0848b",
+    "files": 25
+  },
+  "@knolo/tools": {
+    "version": "0.2.2",
+    "url": "https://registry.npmjs.org/@knolo/tools/-/tools-0.2.2.tgz",
+    "integrity": "sha512-zRbVi62xHOBdeqwmEOPMVtbRmbuorGTyx3GNHTEnw43H1jhlyAUJV245EOQoZlOmbHYy6Brv30L/ubBWpcTu9g==",
+    "compressed": 14206,
+    "treeSHA256": "174c62c44b8a4b2922a792cef80076275ffe1ff6256c81c2f33944fbd7ae229d",
+    "files": 4
+  },
+  "@modelcontextprotocol/core": {
+    "version": "2.3.1",
+    "url": "https://registry.npmjs.org/@modelcontextprotocol/core/-/core-2.3.1.tgz",
+    "integrity": "sha512-laVmIhPGpWi7rG9q+0UigblRN0Hws/Yjlb6qLFtVqryXVLkc4h+yN8z731POD2LnAGQlFe7/tXhUm7Bi0YB91g==",
+    "compressed": 154829,
+    "treeSHA256": "996a7b08d0a37c418f15026711a5626d592bdc06a85fd386bf8edb58358ae2f4",
+    "files": 21
+  },
+  "@modelcontextprotocol/server": {
+    "version": "2.3.1",
+    "url": "https://registry.npmjs.org/@modelcontextprotocol/server/-/server-2.3.1.tgz",
+    "integrity": "sha512-e59MfWuSssj6DoQ96JCTqdW1AXT5/XtnTl0WWd6MU1Ka434fFUGGosCLJbGNySDhHGvxQWoRWK137FXYFkYNWw==",
+    "compressed": 1537977,
+    "treeSHA256": "2db64f92c9621909a00ad05d26dc8548ee16172f96ae6b10406d08d460d40c92",
+    "files": 85
+  },
+  "zod": {
+    "version": "4.3.6",
+    "url": "https://registry.npmjs.org/zod/-/zod-4.3.6.tgz",
+    "integrity": "sha512-rftlrkhHZOcjDwkGlnUtZZkvaPHCsDATp4pGpuOOMDaTdDDXF91wuVDJoWoPsKX/3YPQ5fHuF3STjcYyKr+Qhg==",
+    "compressed": 715997,
+    "treeSHA256": "8ba7babad17b69f1ea7b4137543c4316515fa0dc54d359c3e5bfbc7e1958cd07",
+    "files": 694
+  }
+}

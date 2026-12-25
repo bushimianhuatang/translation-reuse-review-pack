@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "captures": [
+    {"version":1,"card":{"id":"initial","kind":"action","product":"Parcel","source":"Remove {n}","locale":"zh-CN","component":"selection.edit","control":"menu-item","surface":"Work area","bucket":"parcelremove","scope":"project","effect":"detach","first":1,"last":1,"note":"Detach files."}},
+    {"version":1,"card":{"id":"plan-entry","kind":"action","product":"Example UI","source":"Load","locale":"zh-CN","component":"toolbar.run","control":"button","surface":"Practice panel","bucket":"exampleload","scope":"exercise","effect":"plan-opened","first":1,"last":1,"note":"Open the test plan."}},
+    {"version":2,"card":{"id":"blue","kind":"action","product":"Demo","component":"task.owner","source":"Assign {name}","locale":"zh-CN","control":"menu-item","bucket":"personnel","first":1,"last":5,"scope":"task","effect":"assigned","note":"The selected person takes ownership.","surface":"Board"}},
+    {"version":3,"card":{"id":"blue","kind":"action","product":"Demo","component":"task.owner","source":"Assign {name}","locale":"zh-CN","control":"menu-item","bucket":"personnel","first":1,"last":5,"scope":"task","effect":"assigned","note":"The selected person takes ownership.","surface":"Board"}},
+    {"version":4,"card":{"id":"blue","kind":"action","product":"Demo","component":"task.owner","source":"Assign {name}","locale":"zh-CN","control":"menu-item","bucket":"personnel","first":1,"last":5,"scope":"task","effect":"assigned","note":"The selected person takes ownership.","surface":"Board"}}
+  ]
+}

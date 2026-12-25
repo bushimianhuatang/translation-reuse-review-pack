@@ -1,0 +1,1 @@
+{"id":"change-503","bucket":"skiffrestore","product":"Skiffolio","source":"Restore {count}","component":"selection.restore","control":"button","locale":"zh-CN","kind":"action","surface":"Snapshot history","first":10,"last":14,"scope":"snapshot","effect":"restored","note":"Copy the selected revisions into the working set. The count measures revisions."}

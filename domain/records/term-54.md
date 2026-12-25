@@ -1,0 +1,1 @@
+{"id":"term-54","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"term","first":12,"last":13,"scope":"queueing","effect":"ready","status":"pending","target":"送审","note":"The review team has proposed wording for new queue entries."}

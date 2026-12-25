@@ -1,0 +1,1 @@
+{"id":"term-701","bucket":"skiffmute","product":"Skiffolio","source":"Mute","component":"call.toggle","control":"toggle","locale":"zh-CN","kind":"term","first":10,"last":14,"scope":"microphone","effect":"silent","status":"approved","target":"麦克风静音","note":"Use for the outgoing microphone channel."}

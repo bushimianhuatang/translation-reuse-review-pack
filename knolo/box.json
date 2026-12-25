@@ -1,0 +1,25 @@
+{
+  "output": "../o/box",
+  "grokHome": ".",
+  "agentId": "review",
+  "agents": [
+    "review"
+  ],
+  "autoRebuild": false,
+  "scopes": {
+    "files": {
+      "roots": [
+        "./records"
+      ]
+    },
+    "skills": {
+      "roots": []
+    },
+    "memory": {
+      "roots": []
+    },
+    "transcripts": {
+      "roots": []
+    }
+  }
+}

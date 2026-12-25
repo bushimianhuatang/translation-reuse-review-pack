@@ -1,0 +1,21 @@
+id,version,outcome,target,required,rationale
+bulletin,11,keep,发布,change-31 term-14,Readers get the draft immediately and the public wording is in force.
+bulletin,12,keep,发布,change-31 term-14,The location moved but the draft is still published to readers.
+editor,11,keep,发布,change-56 term-14,The earlier desk action makes a story public.
+editor,12,replace,解除锁定,change-56 term-14 change-57 term-36 term-37 term-41,The slot is returned privately. The legacy wording expired and its carryover was withdrawn. Only the unlocking wording stands.
+handoff,11,keep,发布,change-71 term-14,The reviewed story was sent straight to readers.
+handoff,12,review,,change-71 term-14 change-72 term-54,The queue is private. Its only submitted phrase is still awaiting approval.
+inbox,11,keep,归档,change-101 term-101,The filing approval includes its final version.
+inbox,12,block,,change-101 term-101 term-102,The inbox action is unchanged. The filing approval lapsed and its renewal starts next version.
+filters,11,keep,应用,change-201 term-201,The filter drawer uses the short verb through this version.
+filters,12,replace,应用筛选,change-201 term-201 term-202,The new search guide requires the object of the verb even though filtering still works the same way.
+discussion,11,keep,标为已解决,change-301 term-301,The status wording has one governing approval.
+discussion,12,review,,change-301 term-301 term-302,Two distinct active phrases compete for closing the same thread.
+reminder,11,keep,忽略,change-401 term-401,The temporary reminder wording is covered before the withdrawal takes effect.
+reminder,12,block,,change-401 term-401 term-402 term-403,An effective withdrawal vetoes the same wording despite an active listing. The alternative is pending.
+trash,11,keep,还原 {count} 项,change-501 term-501,The count is for items returned to their original folders.
+trash,12,keep,还原 {count} 项,change-501 term-501 change-502 term-502,The recovery folder has its own approval for identical text with the same item counter.
+sharing,11,keep,邀请协作,change-601 term-601,Private reviewer invitations are covered at the old version.
+sharing,12,review,,change-601 term-601 change-602,The sheet has no action card for this version. Do not fill the gap from the next version or another surface.
+call,11,keep,麦克风静音,change-701 term-701,The outgoing microphone action is unambiguous.
+call,12,review,,change-701 term-701 change-702,The same control has incompatible descriptions of which audio direction it silences.

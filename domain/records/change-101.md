@@ -1,0 +1,1 @@
+{"id":"change-101","bucket":"skiffarchive","product":"Skiffolio","source":"Archive","component":"item.menu","control":"menu-item","locale":"zh-CN","kind":"action","surface":"Team inbox","first":10,"last":14,"scope":"mail","effect":"filed","note":"Remove a thread from the active inbox. Search still finds it and a reply brings it back."}

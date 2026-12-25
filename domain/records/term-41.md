@@ -1,0 +1,1 @@
+{"id":"term-41","bucket":"skiffrelease","product":"Skiffolio","source":"Release","component":"toolbar.primary","control":"button","locale":"zh-CN","kind":"term","first":12,"last":13,"scope":"checkout","effect":"unlocked","status":"revoked","target":"发布","note":"The carryover entry was withdrawn after editors mistook unlocking for publication."}

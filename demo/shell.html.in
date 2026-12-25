@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src '@SCRIPT-HASH@'; style-src '@STYLE-HASH@'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>Translation Reuse Review Pack</title>
+<style>@STYLE@</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <div class="brand">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="#073f39"/>
+        <path d="M8 10h15v5H13v10H8zM17 20h5v10H12v-5h5z" fill="#e0f7df"/>
+        <path d="M23 10h9v10h-5v-5h-4zm4 10h5v10h-5zm-5 0h5v5h-5z" fill="#f4cf61"/>
+      </svg>
+      <span>Translation Reuse Review Pack</span>
+    </div>
+    <div class="utility">
+      <span class="offline" id="offline"><span data-icon="archive"></span>Offline review</span>
+      <button class="text-action" id="to-changes" aria-controls="changes" hidden><span data-icon="left"></span><span id="change-return"></span></button>
+      <button class="text-action" id="compare" aria-haspopup="dialog" disabled><span data-icon="chart"></span>Compare methods</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="problem" role="alert">
+    <h1>Review unavailable</h1>
+    <p>This file needs its original embedded archive and JavaScript. Use an intact copy or rebuild it from the supplied data. No decision is available here.</p>
+  </section>
+
+  <div id="review" hidden>
+    <section id="changes" aria-labelledby="changes-title">
+      <div class="intro">
+        <div>
+          <h1 id="changes-title" tabindex="-1">Same button. <em>New instructions.</em></h1>
+          <p id="change-question"></p>
+        </div>
+      </div>
+      <nav class="locations" aria-label="Review examples">
+        <div class="quick" id="journeys" role="group" aria-label="Action changes"></div>
+        <button id="desk" class="browse" aria-controls="archive-view"><span data-icon="editor"></span>Editing desk<span id="desk-count"></span><span data-icon="right"></span></button>
+      </nav>
+
+      <article id="change-view" class="workbench" aria-labelledby="change-surface">
+        <section class="context">
+          <div class="scene">
+            <div class="caption" id="change-origin"></div>
+            <h2 id="change-surface"></h2>
+            <div class="key-line">
+              <span id="change-source" class="key"></span>
+              <div class="previous"><span class="source-text">Previous translation</span><span id="change-old"></span></div>
+            </div>
+            <div id="change-drawing" aria-hidden="true"></div>
+          </div>
+          <div class="notes">
+            <div class="group-caption">
+              <h3>Action description</h3>
+              <span id="change-locale" class="locale mono"></span>
+            </div>
+            <div class="note-pair">
+              <div><span id="from-version" class="version-id"></span><p id="from-note"></p></div>
+              <div><span id="to-version" class="version-id"></span><p id="to-note"></p></div>
+            </div>
+            <div class="keys">
+              <span id="meaning-state"></span>
+              <span class="mono" id="meaning"></span>
+            </div>
+          </div>
+        </section>
+
+        <section id="change-result" class="verdict" aria-label="Decision comparison">
+          <div class="milestones" role="group" aria-label="Select a saved test" id="stages"></div>
+          <div class="ruling" id="ruling"></div>
+          <p id="finding"></p>
+          <p id="guidance"></p>
+          <button class="draft-action" id="try-note" aria-haspopup="dialog" hidden><span data-icon="editor"></span>Try changing the note<span data-icon="right"></span></button>
+          <div class="actions">
+            <button class="solid" id="advance"><span id="advance-label"></span><span data-icon="arrow"></span></button>
+            <button class="light" id="history" aria-haspopup="dialog"><span data-icon="list"></span>Source &amp; history</button>
+            <button class="text-action" id="change-save" aria-haspopup="dialog"><span data-icon="save"></span>Save decision</button>
+          </div>
+        </section>
+
+        <div class="provenance">
+          <span data-icon="archive"></span>
+          <span id="change-origin-note"></span>
+          <button class="text-action" id="trace" aria-controls="change-view"><span id="trace-label"></span><span data-icon="right"></span></button>
+        </div>
+      </article>
+      <p class="boundary" id="change-notice"></p>
+    </section>
+
+    <div id="archive-view" hidden>
+    <div class="intro">
+      <div>
+        <h1 id="archive-title" tabindex="-1">Same word. <em>Different action.</em></h1>
+        <p id="question"></p>
+      </div>
+      <div class="pager">
+        <button class="icon-btn" id="prev" aria-label="Previous case"><span data-icon="left"></span></button>
+        <span id="position" class="mono"></span>
+        <button class="icon-btn" id="next" aria-label="Next case"><span data-icon="right"></span></button>
+      </div>
+    </div>
+
+    <nav class="locations" aria-label="Cases">
+      <div class="quick" id="quick" role="group" aria-label="Compare Release across locations"></div>
+      <button id="browse" class="browse" aria-haspopup="dialog"><span data-icon="grid"></span><span id="case-count"></span><span data-icon="down"></span></button>
+    </nav>
+
+    <article class="workbench" aria-labelledby="location">
+      <section class="context">
+        <div class="scene">
+          <div class="caption"><span id="product"></span><span>/</span><span id="control"></span></div>
+          <h2 id="location"></h2>
+          <div class="key-line"><span id="source" class="key"></span><span class="source-text">Source label</span></div>
+          <div id="drawing" aria-hidden="true"></div>
+        </div>
+        <div class="versions">
+          <div class="group-caption">
+            <h3 id="versions-label">What does it do?</h3>
+            <span class="fine"><span data-icon="switch"></span>Switch version</span>
+          </div>
+          <div role="group" aria-labelledby="versions-label" id="release-switch" class="switch">
+            <button id="before" class="version" aria-controls="decision">
+              <span class="radio"></span><span class="version-id" id="v-before"></span>
+              <span class="behavior" id="a-before"></span>
+            </button>
+            <button id="after" class="version" aria-controls="decision">
+              <span class="radio"></span><span class="version-id" id="v-after"></span>
+              <span class="behavior" id="a-after"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="decision" class="verdict" aria-labelledby="verdict-title">
+        <div class="group-caption">
+          <span id="period" class="caps"></span>
+          <span id="locale" class="locale mono"></span>
+        </div>
+        <h2 id="verdict-title"></h2>
+        <div class="translations">
+          <div><span class="fine">Previous label</span><div class="word"><strong id="old" lang="zh-CN"></strong><span id="old-gloss" class="gloss" hidden></span></div></div>
+          <span class="arrow" data-icon="arrow"></span>
+          <div><span class="fine" id="new-label"></span><div class="word"><strong id="target"></strong><span id="target-gloss" class="gloss" hidden></span></div></div>
+        </div>
+        <p id="reason"></p>
+        <p class="fine" id="proposal" hidden></p>
+        <button class="spot" id="spot" aria-controls="ledger" hidden></button>
+        <div class="actions">
+          <button id="inspect" class="solid" aria-controls="ledger">Inspect evidence<span data-icon="arrow-down"></span></button>
+          <button id="what-if" class="light" aria-haspopup="dialog" hidden><span data-icon="fork"></span>What if…</button>
+          <button id="save" class="light" aria-haspopup="dialog"><span data-icon="save"></span>Save decision</button>
+        </div>
+      </section>
+
+      <div class="provenance">
+        <span data-icon="archive"></span>
+        <span>Knolo retrieved these records in a previous local run. Local rules made the decisions. Switching views only selects saved results.</span>
+        <button class="text-action" id="proof" aria-controls="ledger">Receipt &amp; cite<span data-icon="arrow-down"></span></button>
+      </div>
+    </article>
+
+    <section class="ledger" id="ledger" aria-labelledby="ledger-title">
+      <div class="ledger-heading">
+        <div><div class="caps" id="trail"></div><h2 id="ledger-title" tabindex="-1">Evidence</h2></div>
+        <div class="view" role="group" aria-label="Evidence view">
+          <button id="hits-view" aria-controls="hits"><span data-icon="list"></span>Records</button>
+          <button id="receipt-view" aria-controls="receipt"><span data-icon="receipt"></span>Receipt &amp; cite</button>
+        </div>
+      </div>
+      <div id="hits">
+        <div class="brief">
+          <div><h3>What changed</h3><p id="change"></p></div>
+          <div><h3>Editor’s next step</h3><p id="next-step"></p></div>
+        </div>
+        <div class="ledger-meta">
+          <span id="query"></span>
+          <div class="filters" role="group" aria-label="Filter retrieved records" aria-describedby="overlap" id="filters"></div>
+        </div>
+        <p class="legend" id="overlap"></p>
+        <div id="records"></div>
+        <details id="reference">
+          <summary>Check this decision against the reference</summary>
+          <div id="comparison" class="detail-body"></div>
+        </details>
+      </div>
+      <div id="receipt" hidden></div>
+      <button class="text-action back" id="back"><span data-icon="up"></span>Back to decision</button>
+    </section>
+
+    <footer>
+      <span id="notice"></span>
+      <button class="text-action" id="results" aria-haspopup="dialog">Compare methods<span data-icon="right"></span></button>
+    </footer>
+    </div>
+  </div>
+</main>
+<p class="sr" id="live" role="status" aria-live="polite" aria-atomic="true"></p>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="panel-header">
+    <h2 id="panel-title"></h2>
+    <button id="close" class="icon-btn" aria-label="Close dialog" autofocus><span data-icon="close"></span></button>
+  </div>
+  <div id="panel-body"></div>
+</dialog>
+<script>@SCRIPT@</script>
+</body>
+</html>

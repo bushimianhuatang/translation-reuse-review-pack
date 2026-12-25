@@ -1,0 +1,1 @@
+{"product":"Relay Studio","source":"Save","component":"draft.save","control":"button","locale":"zh-CN","bucket":"relayeditor","scope":"draft","effect":"saved","id":"save-word","kind":"term","first":1,"last":2,"status":"approved","target":"保存","note":"Keep a private draft on the device."}
